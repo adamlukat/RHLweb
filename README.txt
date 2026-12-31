@@ -17,4 +17,5 @@ Files
   index.html   all seven pages
   style.css    colours, type and layout
   site.js      navigation, logo opening, form
+  art.js       the moving illustrations
   assets/      photographs, logo files and fonts
